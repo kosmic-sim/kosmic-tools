@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kosmic-tools"
+version = "0.1.0"
+description = "System-installable CLI and developer tooling for the Kosmic computational physics ecosystem."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+kosmic = "kosmic_tools.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["kosmic_tools*"]
